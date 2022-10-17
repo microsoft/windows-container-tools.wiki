@@ -1,4 +1,4 @@
-**Install CppLint**
+**Install [CppLint](https://pypi.org/project/cpplint/)**
 - You need to have Python installed, e.g. Python3.9
 - In admin mode: `pip3 install cpplint`
 - If you haven't already, add the `site-packages` directory (eg. `C:\Python39\Lib\site-packages`) in the PATH environment variable.
