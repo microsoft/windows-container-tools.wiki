@@ -59,7 +59,7 @@ In the config file there are the three log types you can configure the Log Monit
 
 - **ETW (Event Tracing for Windows)**: ETW is an efficient kernel-level tracing facility that lets you log system or application defined events to a log file or access them real-time. Applications often instrument providers that are enabled to generate events as relevant to the application. The Log Monitor tool can be configured to watch certain relevant providers. The configuration file supports the following fields:
     - `eventFormatMultiLine`: The behavior is the same as described above. This does not have to match the Boolean chosen for the Event Log.
-    - Providers. This field is a list of providers that indicates what providers the Log Monitor tool should monitor. The following fields are supported for each provider:
+    - `providers`: This field is a list of providers that indicates what providers the Log Monitor tool should monitor. The following fields are supported for each provider:
         - `providerName`
         - `providerGuid`: For Server Core or Windows base images, note that either `providerName` or `ProviderGuid` can be provided. **NOTE:** For Nanoserver `providerGuid` is required as resolving provider name to GUID is a known issue. 
         - `level`: a 1-byte integer that enables filtering based on the severity or verbosity of events
